@@ -1,0 +1,20 @@
+{
+  "name": "ci-cid=practice",
+  "version": "1.0.0",
+  "description": "CI/CD practice",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "toc": "node scripts/generate-toc.js"
+  },
+  "keywords": [
+    "ci-cd",
+    "github-actions"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
